@@ -121,6 +121,23 @@
                                  onDelete="CASCADE"/>
     </changeSet>
 
+    <changeSet id="12" author="rodion">
+        <createTable tableName="users">
+            <column name="id" type="BIGSERIAL" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="username" type="VARCHAR(50)">
+                <constraints nullable="false" unique="true"/>
+            </column>
+            <column name="password" type="VARCHAR(255)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="role" type="VARCHAR(20)">
+                <constraints nullable="false"/>
+            </column>
+        </createTable>
+    </changeSet>
+
     <changeSet id="6" author="rodion">
         <createIndex tableName="guests" indexName="idx_guests_room_id">
             <column name="room_id"/>
@@ -136,6 +153,10 @@
 
         <createIndex tableName="guest_services" indexName="idx_guest_services_service_id">
             <column name="service_id"/>
+        </createIndex>
+
+        <createIndex tableName="users" indexName="idx_users_username">
+            <column name="username"/>
         </createIndex>
     </changeSet>
 

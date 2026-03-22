@@ -33,6 +33,10 @@
         <mapstruct.version>1.6.3</mapstruct.version>
         <spring-transaction.version>7.0.5</spring-transaction.version>
         <jakarta-servlet-api.version>6.1.0</jakarta-servlet-api.version>
+        <jjwt.version>0.13.0</jjwt.version>
+        <spring-security-core.version>7.1.0-M2</spring-security-core.version>
+        <spring-security-web.version>7.1.0-M2</spring-security-web.version>
+        <spring-security-config.version>7.1.0-M2</spring-security-config.version>
     </properties>
 
     <build>
