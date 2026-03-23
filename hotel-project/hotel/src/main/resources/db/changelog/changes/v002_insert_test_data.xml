@@ -216,4 +216,50 @@
         </insert>
     </changeSet>
 
+    <changeSet id="13" author="rodion">
+        <!-- Администратор -->
+        <insert tableName="users">
+            <column name="username" value="admin"/>
+            <column name="password" value="$2a$10$tMD4hnxBQNde2NISL8tCbuQNh/k/1ilCigjfoMG7ubkW.tlHOKJIS"/>
+            <column name="role" value="ADMIN"/>
+        </insert>
+
+        <!-- Пользователи -->
+        <insert tableName="users">
+            <column name="username" value="ivanivanov"/>
+            <column name="password" value="$2a$10$Qx1tWmoR7ROZ.Mursxw3gur2TCIBk.A1tG2XL9YsQMOUXTbts2pty"/>
+            <column name="role" value="USER"/>
+        </insert>
+
+        <insert tableName="users">
+            <column name="username" value="mariyapetrova"/>
+            <column name="password" value="$2a$10$305uEbC4.jbCQliYIEVgwOG4qaMVYgPXVnZ4lO/b2hyNOKWYawQRG"/>
+            <column name="role" value="USER"/>
+        </insert>
+
+        <insert tableName="users">
+            <column name="username" value="sergeysidorov"/>
+            <column name="password" value="$2a$10$iKXpZrdrO5v2R/O.YESbfePXXaiRX6NwCjNqgm764aESWCiL70Rpy"/>
+            <column name="role" value="USER"/>
+        </insert>
+
+        <insert tableName="users">
+            <column name="username" value="annakozlova"/>
+            <column name="password" value="$2a$10$OTaTTp7c4oU4FoGhl.eD9uPEdOVWf3NH9tW.XiVXX2pe62px483RW"/>
+            <column name="role" value="USER"/>
+        </insert>
+
+        <insert tableName="users">
+            <column name="username" value="dmitriysmirnov"/>
+            <column name="password" value="$2a$10$rxWBgeaINNstk/vlD71JT.w.raSCqPTd0CuEqYZeUBvTC7ZBXxI5y"/>
+            <column name="role" value="USER"/>
+        </insert>
+
+        <insert tableName="users">
+            <column name="username" value="elenavasileva"/>
+            <column name="password" value="$2a$10$UNEMwE5jzu0i7FsqR21HzOrau/IYXarmM9Pq5GccXv4yLOzYM8Go."/>
+            <column name="role" value="USER"/>
+        </insert>
+    </changeSet>
+
 </databaseChangeLog>

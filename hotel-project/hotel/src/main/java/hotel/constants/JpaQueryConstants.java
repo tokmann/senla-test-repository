@@ -2,6 +2,10 @@ package hotel.constants;
 
 public final class JpaQueryConstants {
 
+    // Пользователи
+    public static final String SELECT_USER_BY_USERNAME =
+        "SELECT u FROM User u WHERE u.username = :username";
+
     // Гости
     public static final String SELECT_ALL_GUESTS_WITH_SERVICES_AND_ROOM =
             "SELECT g FROM Guest g LEFT JOIN FETCH g.services LEFT JOIN FETCH g.room";

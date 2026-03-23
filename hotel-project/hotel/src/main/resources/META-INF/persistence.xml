@@ -9,6 +9,7 @@
         <class>hotel.model.Room</class>
         <class>hotel.model.Service</class>
         <class>hotel.model.StayHistory</class>
+        <class>hotel.model.User</class>
 
         <properties>
             <property name="hibernate.show_sql" value="true"/>
