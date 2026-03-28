@@ -9,6 +9,13 @@ public class CheckInDto {
     private LocalDate checkIn;
     private LocalDate checkOut;
 
+    public CheckInDto(long guestId, int roomNumber, LocalDate checkIn, LocalDate checkOut) {
+        this.guestId = guestId;
+        this.roomNumber = roomNumber;
+        this.checkIn = checkIn;
+        this.checkOut = checkOut;
+    }
+
     public long getGuestId() {
         return guestId;
     }

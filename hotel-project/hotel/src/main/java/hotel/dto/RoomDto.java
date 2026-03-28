@@ -10,6 +10,14 @@ public class RoomDto {
     private boolean isOccupied;
     private boolean underMaintenance;
 
+    public RoomDto(Long id, int number, int capacity, double price, int stars) {
+        this.id = id;
+        this.number = number;
+        this.capacity = capacity;
+        this.price = price;
+        this.stars = stars;
+    }
+
     public Long getId() {
         return id;
     }
