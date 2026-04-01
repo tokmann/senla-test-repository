@@ -7,6 +7,13 @@ public class CreateRoomDto {
     private double price;
     private int stars;
 
+    public CreateRoomDto(int number, int capacity, double price, int stars) {
+        this.number = number;
+        this.capacity = capacity;
+        this.price = price;
+        this.stars = stars;
+    }
+
     public int getNumber() {
         return number;
     }

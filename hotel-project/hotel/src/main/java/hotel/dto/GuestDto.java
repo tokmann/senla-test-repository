@@ -9,6 +9,13 @@ public class GuestDto {
     private Integer roomNumber;
     private int servicesCount;
 
+    public GuestDto(Long id, int age, String firstName, String secondName) {
+        this.id = id;
+        this.age = age;
+        this.firstName = firstName;
+        this.secondName = secondName;
+    }
+
     public Long getId() {
         return id;
     }

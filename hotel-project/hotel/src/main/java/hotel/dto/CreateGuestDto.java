@@ -6,6 +6,12 @@ public class CreateGuestDto {
     private String firstName;
     private String secondName;
 
+    public CreateGuestDto(int age, String firstName, String secondName) {
+        this.age = age;
+        this.firstName = firstName;
+        this.secondName = secondName;
+    }
+
     public int getAge() {
         return age;
     }
